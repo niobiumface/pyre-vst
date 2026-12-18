@@ -2,6 +2,8 @@
 
 Saturator with a burning pyre as its interface: the flames are how hard you hit the curve, the wind is the bias, the colour of the fire is the tone. Tube, tape, fuzz and wavefolder in one plugin, 12 factory presets from EMBERS to WITCH HOWL.
 
+<img src="docs/screenshot.png" alt="Pyre plugin window" width="720">
+
 Free VST3 effect for Windows by [n-f.pro](https://n-f.pro/tools/pyre/). Requirements: Windows 10/11 x64; 64-bit DAW with VST3 support or the Standalone x64 executable; Built with C++20 & JUCE · DSP unit test (dsp_test) in the repository.
 
 ## Download
